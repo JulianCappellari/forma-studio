@@ -1,0 +1,18 @@
+# Task Log
+
+| Task ID | Date | Agent | Prompt IDs | Status | Changed paths | Validation | Session |
+|---|---|---|---|---|---|---|---|
+| FORMA-001 | 2026-12-12 ART | Codex | P-20261212-001 | DONE | public/, server/, scripts/, test/, docs/, README.md, package.json, .env.example, .gitignore, .ai-memory/ | 9 pruebas, sintaxis y peso, navegador escritorio/móvil y reserva e2e | [Sesión](../sessions/2026-12/20261212-FORMA-001.md) |
+| FORMA-002 | 2026-12-12 ART | Codex | P-20261212-002 | DONE | public/style.css, public/booking.css, public/agenda.mjs, docs/DESIGN.md, docs/EXECUTION_EVIDENCE.json, .ai-memory/ | 9 pruebas, sintaxis y peso, agenda y portal visibles; 5 hallazgos atendidos sin supresiones | [Sesión](../sessions/2026-12/20261212-FORMA-002.md) |
+| FORMA-003 | 2026-12-12 ART | Codex | P-20261212-003 | DONE | public/booking.html, public/booking.css, public/booking.mjs, public/studio-team.webp, server/http.mjs, server/store.mjs, test/http.test.mjs, README.md, docs/, .ai-memory/ | 10 pruebas, sintaxis y peso, portal móvil y escritorio; reserva confirmada y verificada en agenda | [Sesión](../sessions/2026-12/20261212-FORMA-003.md) |
+| FORMA-004 | 2026-12-12 ART | Claude Code | P-20261212-004 | DONE | public/, server/http.mjs, test/, scripts/, docs/ | 10 pruebas, check, navegador 320-1440 | — |
+| FORMA-005 | 2026-12-12 ART | Claude Code | P-20261212-005 (implementar librerías de la guía PDF) | DONE | public/, server/http.mjs, test/, scripts/, docs/ | 10 pruebas, check, navegador 320-1440 | — |
+| FORMA-006 | 2026-12-12 ART | Claude Code | P-20261212-006 (mejorar el diseño de /salon) | DONE | public/salon.*, scripts/check.mjs, docs/ | 10 pruebas, check, navegador 320-1440 | — |
+| FORMA-007 | 2026-12-12 ART | Claude Code | P-20261212-007 (mejorar el diseño del portal) | DONE | public/booking.*, public/motion.mjs, docs/ | 10 pruebas, check, navegador 320-1440 | — |
+| FORMA-008 | 2026-12-12 ART | Claude Code | P-20261212-008 (aplicar cinco ideas de un video de referencia) | DONE | public/booking.*, motion.mjs, receipt.mjs, server/http.mjs, test/, docs/ | 10 pruebas, check, navegador 320-1440 | — |
+| FORMA-009 | 2026-12-12 ART | Claude Code | P-20261212-009 (usar retratos sin fondo y fotos del salón para un diseño más premium) | DONE | public/img/, salon.*, booking.*, receipt.mjs, portraits.mjs, server/http.mjs, test/, docs/ | 10 pruebas, check, navegador 320-1440 | — |
+| FORMA-010 | 2026-12-12 ART | Claude Code | P-20261212-010 (mejorar el panel; en celular se chocaban elementos) | DONE | public/admin.*, agenda.mjs, manage.mjs, portraits.mjs, index.html, style.css, server/http.mjs, test/, scripts/check.mjs, docs/ | 10 pruebas, check, navegador 320-1440 | — |
+| FORMA-011 | 2026-12-12 ART | Codex | P-20261212-011 | DONE | docs/PLAN_IMPLEMENTACION_CLAUDE.md, .ai-memory/ | PASS check y 10 pruebas con loopback. NOT_RUN navegador. | [Sesión](../sessions/2026-12/20261212-FORMA-011.md) |
+| FORMA-013 | 2026-12-12 ART | Claude Code | P-20261212-013 (revisar choques en las pantallas de clientes) | DONE | public/salon.css, public/booking.css | cierre del salón en celular, portada y nombres en tablet, alturas del recorrido; 10 pruebas, navegador 320-768 | — |
+| FORMA-014 | 2026-12-12 ART | Claude Code | P-20261212-014 (la portada de /salon quedaba rota al pasar el mouse) | DONE | public/salon.mjs | 10 pruebas, check, mouse en navegador 375 y 1440 | — |
+| FORMA-015 | 2026-12-12 ART | Claude Code | P-20261212-015 (implementar las tres primeras mejoras de la guía) | DONE | server/store.mjs, server/http.mjs, public/booking.mjs, booking.css, receipt.mjs, salon.mjs, salon.css, test/http.test.mjs | 11 pruebas, check, navegador 375 y 1440 | — |

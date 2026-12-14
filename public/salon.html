@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#21352d">
+    <meta name="description" content="Conocé al equipo y los servicios de Forma Studio y reservá tu turno online.">
+    <title>Forma Studio · Peluquería</title>
+    <link rel="icon" href="/mark.svg" type="image/svg+xml">
+    <link rel="preload" href="/vendor/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/vendor/instrument.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/booking.css">
+    <link rel="stylesheet" href="/salon.css">
+    <script src="/vendor/gsap.min.js" defer></script>
+    <script src="/vendor/ScrollTrigger.min.js" defer></script>
+    <script src="/vendor/SplitText.min.js" defer></script>
+    <script src="/vendor/DrawSVGPlugin.min.js" defer></script>
+    <script src="/vendor/Flip.min.js" defer></script>
+    <script src="/vendor/lenis.min.js" defer></script>
+    <script src="/vendor/embla.min.js" defer></script>
+    <script type="module" src="/salon.mjs"></script>
+  </head>
+  <body class="booking-body salon-body">
+    <a href="#contenido" class="skip-link">Ir al contenido</a>
+    <header class="booking-header">
+      <div class="booking-wrap">
+        <a class="brand" href="/salon"><img src="/mark.svg" width="40" height="40" alt=""><span>Forma<span class="brand-studio">Studio</span></span></a>
+        <nav class="salon-nav" aria-label="Principal">
+          <a href="#equipo">Equipo</a>
+          <a href="#servicios">Servicios</a>
+          <a class="button button-primary" href="/reservar">Reservar</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido" tabindex="-1">
+      <section class="booking-wrap hero">
+        <div class="hero-stage">
+          <div class="hero-backdrop" data-backdrop aria-hidden="true"></div>
+          <h1>Elegí quién te atiende.</h1>
+          <div class="hero-people" data-hero></div>
+          <div class="hero-foot">
+            <p>Reservás con la persona que querés, ves sus horarios libres y confirmás en cuatro pasos.</p>
+            <p class="hero-actions">
+              <a class="button button-primary" href="/reservar">Reservar turno</a>
+              <a class="button button-secondary" href="#equipo">Conocer al equipo</a>
+            </p>
+          </div>
+        </div>
+        <p class="hero-demo" data-demo hidden>Demo: el equipo, los retratos, las fotos del salón y los precios son ficticios.</p>
+      </section>
+
+      <section class="team-showcase" id="equipo" aria-labelledby="equipo-titulo">
+        <div class="booking-wrap showcase-head">
+          <h2 id="equipo-titulo">El equipo</h2>
+          <div class="showcase-tabs" data-tabs role="group" aria-label="Ver a cada profesional"></div>
+        </div>
+        <div class="booking-wrap showcase-viewport" data-viewport>
+          <div class="showcase-track" data-team><p role="status">Cargando el equipo…</p></div>
+        </div>
+      </section>
+
+      <section class="salon-tour" data-tour aria-labelledby="salon-titulo" hidden>
+        <div class="booking-wrap"><h2 id="salon-titulo">Pasá y mirá</h2></div>
+        <div class="tour-window" tabindex="0" role="region" aria-label="Fotos del salón">
+          <div class="tour-track">
+            <figure class="tour-tall"><img src="/img/vereda.webp" width="900" height="1125" loading="lazy" alt="Frente del salón con vidriera verde y un árbol en la vereda"><figcaption>La vereda</figcaption></figure>
+            <figure class="tour-wide"><img src="/img/salon.webp" width="1600" height="901" loading="lazy" alt="Salón con tres sillones negros frente a espejos en arco"><figcaption>Las estaciones</figcaption></figure>
+            <figure class="tour-tall"><img src="/img/lavado.webp" width="900" height="1125" loading="lazy" alt="Dos lavacabezas con sillones de cuero junto a la ventana"><figcaption>El lavado</figcaption></figure>
+            <figure class="tour-tall"><img src="/img/color.webp" width="900" height="1125" loading="lazy" alt="Manos con guantes aplicando color a un mechón sobre papel metalizado"><figcaption>El color</figcaption></figure>
+            <figure class="tour-wide"><img src="/img/herramientas.webp" width="1200" height="800" loading="lazy" alt="Tijera, peine, cepillo, broches y toalla sobre madera"><figcaption>Las herramientas</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking-wrap salon-services" id="servicios" aria-labelledby="servicios-titulo">
+        <h2 id="servicios-titulo">Servicios y precios</h2>
+        <div class="service-filter" data-filter role="group" aria-label="Filtrar servicios por profesional"></div>
+        <ul data-services></ul>
+        <p class="services-action"><a class="button button-primary" href="/reservar" data-filter-cta hidden></a></p>
+      </section>
+
+      <section class="booking-wrap salon-steps" aria-labelledby="pasos-titulo">
+        <h2 id="pasos-titulo">Cómo reservás</h2>
+        <div class="steps-body">
+          <svg class="steps-line" viewBox="0 0 2 100" preserveAspectRatio="none" aria-hidden="true"><path d="M1 0V100"/></svg>
+          <ol>
+            <li><h3>Profesional</h3><p>Elegís a alguien del equipo, o dejás que aparezcan los horarios de todos.</p></li>
+            <li><h3>Servicio</h3><p>Ves la duración y el precio antes de seguir.</p></li>
+            <li><h3>Horario</h3><p>Solo se muestran los turnos que están libres.</p></li>
+            <li><h3>Revisión</h3><p>Dejás tu nombre y teléfono, confirmás y te quedás con el comprobante.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="salon-closing">
+        <div class="booking-wrap closing-grid">
+          <div>
+            <div class="closing-faces" data-faces aria-hidden="true"></div>
+            <h2>¿Cuándo te esperamos?</h2>
+            <a class="button button-primary" href="/reservar">Reservar turno</a>
+          </div>
+          <img data-chair src="/img/sillon.webp" width="900" height="1125" loading="lazy" alt="Un sillón libre frente al espejo" hidden>
+        </div>
+      </section>
+    </main>
+    <footer class="booking-wrap booking-footer"><span>Forma Studio · Horario de Buenos Aires</span></footer>
+  </body>
+</html>

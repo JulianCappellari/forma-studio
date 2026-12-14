@@ -1,0 +1,19 @@
+# Latest handoff
+- From agent: Codex
+- To agent: Claude Code
+- Timestamp: 2026-12-12 ART
+- Branch / HEAD / dirty files: sin repo Git.
+- Active task ID: FORMA-011 (`P-20261212-011`)
+- Status: DONE para la guía; implementación pendiente.
+- FORMA-011: [Guía de implementación](../../docs/PLAN_IMPLEMENTACION_CLAUDE.md) con referencias, decisiones sugeridas, tres etapas y aceptación. Cambios limitados a Markdown. Check y 10 pruebas pasaron con loopback; los HTTP habían fallado con `EACCES` sin ese permiso. Navegador NOT_RUN en esta tarea. [Sesión](../sessions/2026-12/20261212-FORMA-011.md).
+- Verified completed work: página /salon (SplitText, ScrollTrigger, DrawSVG, Lenis, Embla), Flip y DrawSVG en el portal, enlace /reservar?con=<id>, íconos Tabler. 10 pruebas y check en verde; navegador 320-1440 sin errores de consola.
+- FORMA-006: /salon rediseñada (muro de retratos, fichas por color, filtro Flip). Pendiente además: fotos de mayor resolución.
+- FORMA-007: portal rediseñado (muro de retratos con «Sin preferencia», color por persona en resumen y ticket, horarios por tramo, acciones fijas).
+- FORMA-008: cinco ideas del video aplicadas al portal (public/receipt.mjs, cortina, selector en celular, «Cambiar», precio en botones). Sin probar en teléfono real.
+- FORMA-009: recortes sin fondo y seis fotos del salón (public/img/) en /salon, portal y comprobante. Sin probar en teléfono real, sin movimiento reducido ni auditoría AA.
+- FORMA-010: panel rediseñado, sobre todo en celular (public/admin.css, barra inferior, sin menú lateral en móvil). Sin probar en teléfono real, sin sesión con contraseña (botón de salir) ni auditoría AA.
+- FORMA-013 (Claude): corregidos choques en /salon (cierre en celular, portada en tablet) y reserva (nombres en tablet).
+- FORMA-015 (Claude): GET /api/public/openings (próximo turno libre por profesional); calendario abre en el primer día con lugar; «Reservar» por servicio en /salon (/reservar?servicio=<id>, admite con=<id>); .ics en la confirmación; «Cambiar profesional/servicio/horario» en la revisión. Probado con reserva ficticia en demo. Sin probar: importar el .ics en un calendario real, teléfono real. Pendiente de la guía: «Gestionar mi turno» (requiere política).
+- Unfinished work: NOT_RUN reduced-motion emulado, lector de pantalla/AA completa, Web Vitals, táctil real. WhatsApp diferido.
+- Decisions / invariants to preserve: sin framework ni build; librerías en public/vendor con `npm.cmd run vendor`; la gestión no carga librerías de movimiento; React/3D/shaders descartados (ver docs/DESIGN.md).
+- Next action: leer la guía y verificar el flujo vigente en demo aislada antes de la etapa 1. Para habilitar autogestión, resolver plazo, elegibilidad, cambio de profesional y recuperación del enlace privado. Para operar, usar fotos reales con permiso.

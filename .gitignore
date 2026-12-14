@@ -1,0 +1,6 @@
+.env
+data/
+node_modules/
+coverage/
+*.sqlite*
+.impeccable/hook.cache.json

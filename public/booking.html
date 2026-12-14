@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#21352d">
+    <meta name="description" content="Elegí a tu profesional, consultá los horarios y reservá tu turno en Forma Studio.">
+    <title>Reservá tu turno · Forma Studio</title>
+    <link rel="icon" href="/mark.svg" type="image/svg+xml">
+    <link rel="preload" href="/vendor/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/vendor/instrument.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/booking.css">
+    <script src="/vendor/gsap.min.js" defer></script>
+    <script src="/vendor/DrawSVGPlugin.min.js" defer></script>
+    <script type="module" src="/booking.mjs"></script>
+  </head>
+  <body class="booking-body">
+    <a href="#booking" class="skip-link">Ir a la reserva</a>
+    <header class="booking-header">
+      <div class="booking-wrap">
+        <a class="brand" href="/salon"><img src="/mark.svg" width="40" height="40" alt=""><span>Forma<span class="brand-studio">Studio</span></span></a>
+        <span class="booking-header-label" data-booking-mode>Reserva online</span>
+      </div>
+    </header>
+    <main id="booking" class="booking-wrap booking-main" tabindex="-1"><p role="status">Preparando tu reserva…</p></main>
+    <footer class="booking-wrap booking-footer"><span>Horario de Buenos Aires</span> · <a href="/salon">Conocé el salón</a></footer>
+    <noscript>Activá JavaScript para reservar tu turno.</noscript>
+  </body>
+</html>

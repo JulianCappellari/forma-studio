@@ -1,0 +1,257 @@
+{
+  "suite_version": "3.0.0-rc.4",
+  "mode": "build",
+  "project_type": "fullstack",
+  "experience_mode": {
+    "admin": "product",
+    "portal": "premium-experience",
+    "salon": "premium-experience"
+  },
+  "ai_policy": "unspecified",
+  "capabilities": {
+    "has_ui": true,
+    "has_api_or_storage": true,
+    "creative_showcase": false,
+    "uses_gsap_plugins": true,
+    "uses_webgl": false,
+    "has_generated_assets": true,
+    "has_narrative_motion": true,
+    "changes_components": true,
+    "changes_product": true,
+    "adversarial_required": true,
+    "needs_algorithmic": true,
+    "needs_human_experience": false,
+    "uses_ai_models": false,
+    "needs_data_engineering": true,
+    "needs_reliability": false,
+    "needs_evolution": false,
+    "needs_integration": false,
+    "needs_research": false
+  },
+  "skills_read": [
+    {
+      "name": "project-architect",
+      "references": [
+        "routing.md",
+        "workflow-and-gates.md",
+        "security-and-autonomy.md",
+        "specialty-routing.md",
+        "fidelity-contract.md",
+        "execution-evidence.md",
+        "handoff-protocol.md"
+      ]
+    },
+    {
+      "name": "product-engineering",
+      "references": [
+        "product-and-mvp.md",
+        "architecture-and-stack.md"
+      ]
+    },
+    {
+      "name": "premium-ux-ui",
+      "references": [
+        "design-principles.md",
+        "creative-quality-bar.md",
+        "component-selection.md",
+        "inspiration-directory.md",
+        "tool-catalog.md"
+      ]
+    },
+    {
+      "name": "quality-security",
+      "references": [
+        "verification-gates.md",
+        "security-review.md",
+        "visual-acceptance.md",
+        "performance-gates.md",
+        "adversarial-engineering.md",
+        "visual-quality-rubric.md"
+      ]
+    },
+    {
+      "name": "algorithmic-intelligence",
+      "references": [
+        "decisions-and-validation.md"
+      ]
+    },
+    {
+      "name": "data-engineering",
+      "references": [
+        "data-contracts-and-pipelines.md"
+      ]
+    },
+    {
+      "name": "visual-production",
+      "references": [
+        "asset-pipelines.md",
+        "asset-checklist.md",
+        "availability-and-asset-policy.md"
+      ]
+    },
+    {
+      "name": "project-memory-bridge",
+      "origin": "external",
+      "references": [
+        "schema.md",
+        "operations.md",
+        "security.md"
+      ]
+    },
+    {
+      "name": "smart-context-efficiency",
+      "origin": "external",
+      "references": []
+    },
+    {
+      "name": "computer-use:computer-use",
+      "origin": "external",
+      "references": []
+    },
+    {
+      "name": "impeccable",
+      "origin": "external",
+      "references": [
+        "polish.md",
+        "hooks.md",
+        "craft-floor.md",
+        "new-work.md",
+        "bolder.md"
+      ]
+    },
+    {
+      "name": "video-understanding",
+      "origin": "external",
+      "references": []
+    },
+    {
+      "name": "imagegen",
+      "origin": "external",
+      "references": [
+        "prompting.md"
+      ]
+    },
+    {
+      "name": "frontend-design",
+      "origin": "external",
+      "references": []
+    },
+    {
+      "name": "emil-design-eng",
+      "origin": "external",
+      "references": []
+    },
+    {
+      "name": "creative-motion",
+      "references": [
+        "motion-choice.md",
+        "gsap-advanced.md",
+        "creative-showcase-protocol.md"
+      ]
+    }
+  ],
+  "artifacts": {
+    "product": "docs/PRODUCT.md",
+    "design": "docs/DESIGN.md",
+    "architecture": "docs/ARCHITECTURE.md",
+    "art_direction": "docs/DESIGN.md"
+  },
+  "decisions": {
+    "scope": "MVP full stack de una sede en español de Argentina. Marca provisoria Forma Studio.",
+    "stack": "Node.js 24.21.0 y SQLite 3.53.4 verificados. HTML, CSS y módulos ES nativos. GSAP y tipografías Fontsource copiados a public/vendor. Lenis, Embla e íconos Tabler también vendorizados.",
+    "design": "Portal: retratos protagonistas con tinte por profesional. Gestión: modo producto. Ver docs/DESIGN.md. Página /salon con narrativa de scroll y carrusel del equipo.",
+    "booking": "Profesional o sin preferencia, servicio, horario y revisión. Intervalos de 15 minutos, transacción y triggers SQLite, zona civil Buenos Aires.",
+    "visual_production": "Tríptico original de profesionales ficticios generado con ImageGen y convertido por FFmpeg a WebP local. Los perfiles operativos y de demo sin retrato usan iniciales. El portal conserva los nombres aunque la imagen no cargue."
+  },
+  "checks": [
+    {
+      "name": "syntax",
+      "status": "PASS",
+      "evidence": "npm.cmd run check verificó sintaxis y presupuestos."
+    },
+    {
+      "name": "api",
+      "status": "PASS",
+      "evidence": "npm.cmd test completó 10 pruebas, con las rutas nuevas de /salon y sus librerías; npm audit sin vulnerabilidades."
+    },
+    {
+      "name": "browser-flow",
+      "status": "PASS",
+      "evidence": "Panel a 320, 375 y 1440 px: agenda (lista, grilla, semana, filtro), clientes, servicios, equipo, ventanas de detalle, alta de turno y de servicio, sin desplazamiento horizontal de página. Reserva y salón verificados en FORMA-009."
+    },
+    {
+      "name": "visual-inspection",
+      "status": "PASS",
+      "evidence": "Portal a 320, 375 y 1440 px y /salon a 320, 375 y 1440 px sin desplazamiento horizontal."
+    },
+    {
+      "name": "accessibility",
+      "status": "NOT_RUN",
+      "evidence": "Comprobación puntual: foco por teclado en la barra lateral y nombres accesibles conservados. Sin auditoría AA completa."
+    },
+    {
+      "name": "screen-reader-audit",
+      "status": "NOT_RUN",
+      "evidence": "Se inspeccionó el árbol de accesibilidad; queda pendiente una sesión con lector de pantalla y auditoría AA completa."
+    },
+    {
+      "name": "performance",
+      "status": "PASS",
+      "evidence": "npm.cmd run check: JS y CSS propios 166742 bytes (tope 176 KiB); librerías portal 77708 y salón 196199; panel sin librerías. Web Vitals sin medir."
+    },
+    {
+      "name": "web-vitals",
+      "status": "NOT_RUN",
+      "evidence": "Queda pendiente instrumentar LCP, INP y CLS para un piloto alojado con datos representativos."
+    },
+    {
+      "name": "security-review",
+      "status": "PASS",
+      "evidence": "Revisión local y pruebas de API: sesión obligatoria, revocación, origen de mutaciones, proyección pública, límite de entrada y contraseña en modo operativo."
+    },
+    {
+      "name": "algorithmic-validation",
+      "status": "PASS",
+      "evidence": "Oráculo independiente por minuto, descansos, adyacencia, capacidad por profesional y borde exacto de anticipación."
+    },
+    {
+      "name": "data-integrity",
+      "status": "PASS",
+      "evidence": "Persistencia entre aperturas, replay idempotente, rollback de cliente ante conflicto, reprogramación con snapshot y doble solicitud concurrente."
+    },
+    {
+      "name": "visual-quality",
+      "status": "NOT_RUN",
+      "evidence": "Pantallas revisadas sin bloqueantes, pero faltan fotogramas por transición de /salon (inicio, medio, fin) en escritorio y móvil."
+    },
+    {
+      "name": "reduced-motion",
+      "status": "NOT_RUN",
+      "evidence": "Implementado en motion.mjs y CSS; no se pudo emular la preferencia en el navegador."
+    }
+  ],
+  "scope_exclusions": [
+    "Despliegue público y operación de infraestructura",
+    "WhatsApp, cobros, recordatorios externos, feriados, excepciones de agenda, lista de espera, múltiples sedes y cuentas individuales"
+  ],
+  "limitations": [
+    "Piloto con un salón y políticas de retención y recuperación de datos pendientes.",
+    "Demo local usa fichas ficticias y credenciales automáticas; la operación usa base independiente y sesión con contraseña.",
+    "El modo operativo usa una única instancia con SQLite en disco local. El limitador del proxy y backups deben verificarse antes de exponer el servicio."
+  ],
+  "visual_review": {
+    "captures": [
+      "docs/visual-review/portal-equipo-1024.jpg",
+      "docs/visual-review/portal-equipo-390.jpg",
+      "docs/visual-review/portal-confirmacion-1440.jpg",
+      "docs/visual-review/agenda-1440.jpg"
+    ],
+    "rounds": 2,
+    "blockers_open": 0,
+    "quality_issues_open": 1,
+    "quality_issue_notes": [
+      "Retratos de demo algo suaves en pantallas de alta densidad"
+    ],
+    "motion_frames": []
+  }
+}

@@ -1,0 +1,1 @@
+Embla Carousel 8.6.0. Licencia MIT: https://github.com/davidjerleke/embla-carousel
